@@ -103,3 +103,49 @@ article:nth-child(even) i{animation-delay:-1.5s}
     animation-play-state: paused;
     transform: scale(1.15) rotate(-5deg);
 }
+/* Bigger Sprite image */
+.grid article:first-child .pic {
+    height: 230px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    background: #fff;
+}
+
+.grid article:first-child .pic i {
+    display: none;
+}
+
+.grid article:first-child .pic img {
+    position: static;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    padding: 0;
+    animation: spriteFloat 3s ease-in-out infinite;
+}
+
+/* Smaller premium price */
+.price {
+    display: inline-block;
+    font-size: 17px;
+    font-weight: 700;
+    font-family: 'Poppins', sans-serif;
+    color: #fff;
+    background: linear-gradient(135deg, #172B4D, #2457A7);
+    padding: 3px 15px;
+    border-radius: 20px;
+    margin: 5px 0;
+    box-shadow: 0 3px 8px #172B4D30;
+}
+
+@keyframes spriteFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-7px);
+    }
+}
