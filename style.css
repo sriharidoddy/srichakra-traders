@@ -45,7 +45,7 @@ footer a{color:var(--white);margin:0 8px;display:inline-block}
 .nav{background:#0b4a13}
 .logo,nav a,.burger{color:#fff}
 nav a:hover{color:#8fe3b0}
-.hero{background:#0B2A4A}
+.hero{background:#072af0}
 /* Product pictures and animations */
 .pic{position:relative;height:170px;margin-bottom:14px;display:grid;place-items:center}
 .pic i{margin:0;animation:float 3s ease-in-out infinite}
