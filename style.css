@@ -42,10 +42,10 @@ footer a{color:var(--white);margin:0 8px;display:inline-block}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 
 /* Navy header theme */
-.nav{background:#0b4a13}
+.nav{background:#7a77d6e2}
 .logo,nav a,.burger{color:#fff}
 nav a:hover{color:#8fe3b0}
-.hero{background:#072af0}
+.hero{background:#072af0}s
 /* Product pictures and animations */
 .pic{position:relative;height:170px;margin-bottom:14px;display:grid;place-items:center}
 .pic i{margin:0;animation:float 3s ease-in-out infinite}
