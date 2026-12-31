@@ -57,3 +57,49 @@ article:nth-child(even) i{animation-delay:-1.5s}
 .js article,.js .why li{transition:opacity .6s,translate .6s,transform .25s}
 .js .show{opacity:1!important;translate:0 0!important}
 @keyframes float{50%{transform:translateY(-10px)}}
+/* Sprite image animation only */
+.grid article:first-child .pic {
+    height: 170px;
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #fff;
+    border-radius: 10px;
+}
+
+.grid article:first-child .pic i {
+    display: none;
+}
+
+.grid article:first-child .pic img {
+    position: static;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    padding: 8px;
+    background: transparent;
+    border-radius: 10px;
+
+    animation: spriteFloat 3s ease-in-out infinite;
+    transition: transform 0.4s ease;
+}
+
+/* Floating animation */
+@keyframes spriteFloat {
+    0%, 100% {
+        transform: translateY(0) scale(1);
+    }
+
+    50% {
+        transform: translateY(-10px) scale(1.04);
+    }
+}
+
+/* Hover animation */
+.grid article:first-child:hover .pic img {
+    animation-play-state: paused;
+    transform: scale(1.15) rotate(-5deg);
+}
