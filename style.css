@@ -1,4 +1,4 @@
-:root{--pink:#5b072d;--white:#fff;--bg:#EAF4EE;--grey:#F5F7F5;--ink:#202020;color-scheme:light}
+:root{--pink:#5b0707;--white:#fff;--bg:#EAF4EE;--grey:#F5F7F5;--ink:#202020;color-scheme:light}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{font-family:"Segoe UI",system-ui,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
@@ -42,7 +42,7 @@ footer a{color:var(--white);margin:0 8px;display:inline-block}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 
 /* Navy header theme */
-.nav{background:#7a77d6e2}
+.nav{background:#172B4D}
 .logo,nav a,.burger{color:#fff}
 nav a:hover{color:#8fe3b0}
 .hero{background:#072af0}s
